@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mobiledabao-proto",
+    "crates/mobiledabao-hal",
+    "crates/mobiledabao-cmd",
+    "crates/mobiledabao-agent-core",
+    "crates/dabao-firmware",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"

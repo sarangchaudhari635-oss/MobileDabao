@@ -1,0 +1,11 @@
+[package]
+name = "mobiledabao-agent-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Reusable no_std USB binary serial adapter and agent loop for Xous usb-bao1x"
+
+[dependencies]
+mobiledabao-proto = { path = "../mobiledabao-proto" }
+mobiledabao-hal = { path = "../mobiledabao-hal" }
+mobiledabao-cmd = { path = "../mobiledabao-cmd" }

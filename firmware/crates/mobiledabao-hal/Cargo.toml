@@ -1,0 +1,8 @@
+[package]
+name = "mobiledabao-hal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Hardware abstraction traits and board constraints for Baochip-1x Dabao (no fabricated drivers)"
+
+[dependencies]

@@ -1,0 +1,11 @@
+[package]
+name = "dabao-firmware"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Baochip-1x Dabao target firmware crate (Milestone 1 skeleton; bao1x-hal binding deferred to Milestone 2)"
+
+[dependencies]
+mobiledabao-proto = { path = "../mobiledabao-proto" }
+mobiledabao-hal = { path = "../mobiledabao-hal" }
+mobiledabao-cmd = { path = "../mobiledabao-cmd" }

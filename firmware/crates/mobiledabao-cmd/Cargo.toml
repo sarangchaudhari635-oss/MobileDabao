@@ -1,0 +1,10 @@
+[package]
+name = "mobiledabao-cmd"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Command dispatcher and firmware application coordinator separated from bao1x drivers"
+
+[dependencies]
+mobiledabao-proto = { path = "../mobiledabao-proto" }
+mobiledabao-hal = { path = "../mobiledabao-hal" }
