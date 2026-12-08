@@ -1,14 +1,19 @@
 # Root gitignore for MobileDabao
 .gradle/
 android/.gradle/
+android/.kotlin/
 android/local.properties
 android/**/build/
-android/.idea/
+.idea/
+**/.idea/
+**/.kotlin/
 *.iml
 *.apk
 *.aab
 *.keystore
 *.jks
+*.log
+*.tmp
 firmware/target/
 .DS_Store
 Thumbs.db
